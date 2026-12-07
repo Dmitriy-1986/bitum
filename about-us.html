@@ -29,355 +29,54 @@
 
     <title>Творче об'єднання - Бітум</title>
 
-    <!-- Schema.org -->
+    <!-- Schema.org: Organization -->
     <script type="application/ld+json">
         {
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          "foundingDate": "2003",
-          "employees": "6",
-          "description": "Стислий опис історії реп гурту БІТУМ, та головних історичних подій учасників гурту з моменту заснування по нинішній час",
-          "url": "https://bitum.pp.ua/about-us.html",
-          "logo": "https://bitum.pp.ua/assets/img/bitum-logo.jpg",
-          "email": "bitum2003@gmail.com",
-           "breadcrumb": {
-              "@type": "BreadcrumbList",
-              "itemListElement": [{
-                "@type": "ListItem",
-                "position": "1",
-                "name": "Головна",
-                "item": "https://bitum.pp.ua/"
-              },{
-                "@type": "ListItem",
-                "position": "2",
-                "name": "Про Нас",
-                "item": "https://bitum.pp.ua/about-us.html"
-              }]
-          }
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://bitum.pp.ua/#organization",
+            "name": "Творче об'єднання «Бітум»",
+            "foundingDate": "2003",
+            "numberOfEmployees": {
+                "@type": "QuantitativeValue",
+                "value": 6
+            },
+            "description": "Стислий опис історії реп гурту БІТУМ та головних історичних подій учасників гурту з моменту заснування по нинішній час.",
+            "url": "https://bitum.pp.ua/",
+            "logo": "https://bitum.pp.ua/assets/img/bitum-logo.jpg",
+            "email": "bitum2003@gmail.com"
+        }
+    </script>
+
+    <!-- Schema.org: BreadcrumbList -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Головна",
+                    "item": "https://bitum.pp.ua/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Про Нас",
+                    "item": "https://bitum.pp.ua/about-us.html"
+                }
+            ]
         }
     </script>
 
     <!-- CSS -->
     <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/about-us.css">
 
     <!-- Owl Carousel -->
     <link rel="stylesheet" href="./assets/libs/OwlCarousel/owl.carousel.min.css">
     <link rel="stylesheet" href="./assets/libs/OwlCarousel/owl.theme.default.min.css">
-
-    <style>
-        .wrapper-loader {
-            position: fixed;
-            inset: 0;
-            z-index: 9999;
-            background-color: #000;
-            display: grid;
-            place-items: center;
-            transition: opacity 0.25s, visibility 1s;
-            height: 100%;
-            width: 100%;
-        }
-
-        .fade {
-            opacity: 0;
-            visibility: hidden;
-        }
-
-        .loader img {
-            width: 30px;
-        }
-
-        #titleAboutUs {
-            color: var(--color-indigo);
-        }
-    </style>
-
-    <!-- Style Card -->
-    <style>
-        .item {
-            display: flex;
-            justify-content: center;
-        }
-
-        .card {
-            position: relative;
-            width: 280px;
-            height: 380px;
-            background: #fff;
-            overflow: hidden;
-            font-family: sans-serif;
-        }
-
-        .imgBx img {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-
-            transition: filter 0.5s ease;
-            filter: grayscale(50%);
-
-        }
-
-        .imgBx img:hover {
-            filter: grayscale(0%);
-        }
-
-        input,
-        .toggle {
-            position: absolute;
-            width: 50px;
-            height: 50px;
-            bottom: 20px;
-            right: 20px;
-            outline: none;
-            z-index: 10;
-        }
-
-        input {
-            opacity: 0;
-        }
-
-        .toggle {
-            pointer-events: none;
-            border-radius: 50%;
-            background: #fff;
-            transition: 0.5s;
-            text-align: center;
-            line-height: 50px;
-            font-size: 36px;
-            /*box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);*/
-        }
-
-        input:checked~.toggle {
-            /* box-shadow: 0 0 0 500px #232629;*/
-            transform: rotate(225deg);
-        }
-
-        .imgBx,
-        .details {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-        }
-
-        .details {
-            /*padding: 20px;*/
-            box-sizing: border-box;
-            z-index: 9;
-            pointer-events: none;
-            transition: 0.5s;
-            opacity: 0;
-            margin: auto;
-        }
-
-        input:checked~.details {
-            opacity: 1;
-            transition-delay: 0.5s;
-        }
-
-        .details h2 {
-            margin-bottom: 5px;
-            color: #fff;
-        }
-
-        .details p {
-            margin: 0;
-            padding: 0;
-            color: #fff;
-        }
-
-        .details h2 {
-            margin: 0
-        }
-    </style>
-
-    <style>
-        /* about-us */
-        .about-us-content {
-            padding: 20px;
-        }
-
-        .about-us-content p {
-            text-indent: 30px;
-            text-align: justify;
-        }
-    </style>
-
-    <style>
-        /* owl-carousel */
-        .owl-carousel .owl-nav button.owl-next,
-        .owl-carousel .owl-nav button.owl-prev {
-            font-size: 66px !important;
-            color: #D6D6D6 !important;
-            background: none !important;
-            border: none !important;
-            outline: none !important;
-            cursor: pointer;
-            transition: color 0.3s ease !important;
-        }
-
-        .owl-theme .owl-nav [class*='owl-']:hover {
-            color: #555555 !important;
-            background: none !important;
-            text-decoration: none !important;
-        }
-
-        .owl-theme .owl-nav .owl-prev {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            left: -60px;
-        }
-
-        .owl-theme .owl-nav .owl-next {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            right: -60px;
-        }
-
-        @media (max-width: 1100px) {
-            .owl-theme .owl-nav .owl-prev {
-                left: 15px !important;
-            }
-
-            .owl-theme .owl-nav .owl-next {
-                right: 15px !important;
-            }
-
-            .owl-carousel .owl-nav button.owl-next,
-            .owl-carousel .owl-nav button.owl-prev {
-                font-size: 50px !important;
-                text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
-            }
-        }
-
-        /* Адаптация для планшетов и мобильных */
-        @media (max-width: 1100px) {
-            .owl-carousel {
-                overflow: visible !important;
-            }
-
-            .owl-theme .owl-nav .owl-prev {
-                left: 15px !important;
-            }
-
-            .owl-theme .owl-nav .owl-next {
-                right: 15px !important;
-            }
-
-            .owl-carousel .owl-nav button.owl-next,
-            .owl-carousel .owl-nav button.owl-prev {
-                font-size: 50px !important;
-                color: #D6D6D6 !important;
-                z-index: 1000;
-            }
-        }
-
-        @media (max-width: 480px) {
-
-            .owl-carousel .owl-nav button.owl-next,
-            .owl-carousel .owl-nav button.owl-prev {
-                font-size: 35px !important;
-            }
-        }
-    </style>
-
-    <!-- FEEDBACK-->
-    <style>
-        .feedback {
-            display: flex;
-            align-items: center;
-            gap: 30px;
-            padding: 20px;
-            margin: 40px auto;
-            max-width: 1100px;
-            background: #232629;
-            border: 1px solid #383838;
-
-            overflow: hidden;
-        }
-
-        .feedback-image {
-            flex: 0 0 32%;
-        }
-
-        .feedback-image img {
-            display: block;
-            width: 100%;
-            max-height: 240px;
-            object-fit: contain;
-        }
-
-        .feedback-content {
-            flex: 1;
-        }
-
-        .feedback-content h2 {
-            margin: 0 0 20px;
-            color: #e9b12d;
-            font-size: 30px;
-            font-weight: 700;
-        }
-
-        .feedback-content p {
-            margin: 0 0 25px;
-            color: #d0d0d0;
-            font-size: 16px;
-            line-height: 1.6;
-        }
-
-        .feedback-button {
-            display: inline-flex;
-            align-items: center;
-            gap: 20px;
-            padding: 12px 24px;
-            background: #e9b12d;
-            color: #171717;
-            font-weight: 700;
-            text-decoration: none;
-            border-radius: 4px;
-            transition: background 0.3s, transform 0.3s;
-        }
-
-        .feedback-button:hover {
-            text-decoration: none;
-            background: #f5c34e;
-            transform: translateY(-2px);
-        }
-
-        .feedback-button span {
-            font-size: 22px;
-        }
-
-        @media (max-width: 650px) {
-            .feedback {
-                flex-direction: column;
-                gap: 15px;
-                padding: 20px;
-                text-align: center;
-            }
-
-            .feedback-image {
-                flex: auto;
-                width: 100%;
-                max-width: 320px;
-            }
-
-            .feedback-content h2 {
-                font-size: 24px;
-            }
-
-            .feedback-content p {
-                font-size: 14px;
-            }
-        }
-    </style>
-    <!-- //FEEDBACK-->
 
     <!--favicon.ico-->
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
@@ -441,7 +140,7 @@
                             <div class="toggle">+</div>
 
                             <div class="imgBx">
-                                <img src="/assets/img/cards/Oneal-2025.png"> <!-- AVA -->
+                                <img src="/assets/img/cards/Oneal-2025.png" alt="ONEAL"> <!-- AVA -->
                             </div>
                             <div class="details">
                                 <img src="/assets/img/cards/nik/ONEAL.jpg" alt="ONEAL"> <!-- Graffity Nik -->
@@ -456,7 +155,7 @@
                             <div class="toggle">+</div>
 
                             <div class="imgBx">
-                                <img src="/assets/img/cards/Yura-card.png">
+                                <img src="/assets/img/cards/Yura-card.png" alt="WASP">
                             </div>
                             <div class="details">
                                 <img src="/assets/img/cards/nik/WASP.jpg" alt="WASP">
@@ -471,7 +170,7 @@
                             <div class="toggle">+</div>
 
                             <div class="imgBx">
-                                <img src="/assets/img/cards/Maxym-card.png">
+                                <img src="/assets/img/cards/Maxym-card.png" alt="DIP">
                             </div>
                             <div class="details">
                                 <img src="/assets/img/cards/nik/DIP.jpg" alt="DIP">
@@ -486,7 +185,7 @@
                             <div class="toggle">+</div>
 
                             <div class="imgBx">
-                                <img src="/assets/img/cards/V.png">
+                                <img src="/assets/img/cards/V.png" alt="VLAD">
                             </div>
                             <div class="details">
                                 <img src="/assets/img/cards/nik/VLAD.jpg" alt="VLAD">
@@ -501,7 +200,7 @@
                             <div class="toggle">+</div>
 
                             <div class="imgBx">
-                                <img src="/assets/img/cards/D.png">
+                                <img src="/assets/img/cards/D.png" alt="NR">
                             </div>
                             <div class="details">
                                 <img src="/assets/img/cards/nik/NR.jpg" alt="NR">
@@ -516,7 +215,7 @@
                             <div class="toggle">+</div>
 
                             <div class="imgBx">
-                                <img src="/assets/img/cards/Dima84.jpg">
+                                <img src="/assets/img/cards/Dima84.jpg" alt="DMA">
                             </div>
                             <div class="details">
                                 <img src="/assets/img/cards/nik/DMA.jpg" alt="DMA">
@@ -529,7 +228,7 @@
                 <div id="history" style="margin-top:50px;"></div>
                 <br><br>
                 <div class="title-block">
-                    <img width="60px" src="./assets/img/monogram-for-text.png" alt="monogram">
+                    <img src="./assets/img/monogram-for-text.png" alt="monogram" style="width:60px;">
                     <h2>Історія</h2>
                 </div>
                 <div id="aboutUsContent" class="about-us-content">
@@ -774,7 +473,6 @@
                         Деякі деталі відтворено з колективної пам'яті. <br>
                         <a href="https://bitum.pp.ua/archive.html" title="Архів БІТУМ">Архів БІТУМ доступний онлайн.</a>
                     </span>
-                    <br><br>
                 </div>
 
                 <!-- FEEDBACK-->
@@ -819,13 +517,14 @@
     <script src="./assets/libs/OwlCarousel/owl.carousel.js"></script>
 
     <!-- JavaScript -->
-    <script defer src="./assets/js/script.js"></script>
-    <script defer src="./assets/js/header-navigation.js"></script>
-    <script defer src="./assets/js/about-us.js"></script>
-    <script defer src="./assets/js/footer.js"></script>
-    <script defer src="./assets/js/back-to-top.js"></script>
-    <script defer src="./assets/js/scrollIndicator.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/header-navigation.js"></script>
+    <script src="./assets/js/about-us.js"></script>
+    <script src="./assets/js/footer.js"></script>
+    <script src="./assets/js/back-to-top.js"></script>
+    <script src="./assets/js/scrollIndicator.js"></script>
 
+    <!-- owl-carousel -->
     <script>
         $(document).ready(function () {
             $(".owl-carousel").owlCarousel({
@@ -851,10 +550,16 @@
         });
     </script>
 
+    <!-- loader -->
     <script>
         window.addEventListener('load', () => {
             const wrapperLoader = document.querySelector('.wrapper-loader');
+            if (!wrapperLoader) return;
+
             wrapperLoader.classList.add('fade');
+            wrapperLoader.addEventListener('transitionend', () => {
+                wrapperLoader.style.display = 'none';
+            }, { once: true });
         });
     </script>
 
