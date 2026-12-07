@@ -13,8 +13,10 @@
 @import url('./blocks/login-archive.css');
 @import url('./blocks/scroll-down.css');
 @import url('./blocks/sharing-button.css');
-/*@import url('./blocks/ ...');*/
-/*@import url('./blocks/ ...');*/
-/*@import url('./blocks/ ...');*/
-/*@import url('./blocks/ ...');*/
-/*@import url('./blocks/ ...');*/
+
+a,
+a:hover,
+a:focus,
+a:visited {
+    text-decoration: none;
+}
