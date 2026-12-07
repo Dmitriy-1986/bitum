@@ -2,67 +2,92 @@
 <html lang="uk">
 
 <head>
-    <!-- bgcolor theme brozer-->
-    <meta name="msapplication-TileColor" content="#000">
-    <meta name="theme-color" content="#000">
-    <!-- end bgcolor theme -->
-
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- Browser theme color-->
+    <meta name="msapplication-TileColor" content="#000000">
+    <meta name="theme-color" content="#000000">
+    <!-- //Browser theme color -->
 
     <!-- Open Graph data-->
-    <meta property="og:title" content="Творче об'єднання - Бітум">
+    <meta property="og:site_name" content="Творче об'єднання «Бітум»">
+    <meta property="og:title" content="Архів — Творче об'єднання «Бітум»">
     <meta property="og:description"
-        content="Бітум | Архів - тут ви зможете знайти архівну музику, світлини, афіші, згадки в газетах та інші архівні файли реп гурту БІТУМ за весь період творчості">
+        content="Бітум | Архів — тут ви зможете знайти архівну музику, світлини, афіші, згадки в газетах та інші архівні файли реп гурту БІТУМ за весь період творчості">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://bitum.pp.ua/">
+    <meta property="og:url" content="https://bitum.pp.ua/archive.html">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
     <meta property="og:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
     <!--End Open Graph data-->
 
-    <meta name="title" content="Творче об'єднання - Бітум">
     <meta name="description"
-        content="Бітум | Архів - тут ви зможете знайти архівну музику, світлини, афіші, згадки в газетах та інші архівні файли реп гурту БІТУМ за весь період творчості">
-    <meta name="keywords"
-        content="Бітум | Архів - тут ви зможете знайти архівну музику, світлини, афіші, згадки в газетах та інші архівні файли реп гурту БІТУМ за весь період творчості">
+        content="Бітум | Архів — тут ви зможете знайти архівну музику, світлини, афіші, згадки в газетах та інші архівні файли реп гурту БІТУМ за весь період творчості.">
+    <meta name="keywords" content="Бітум, архів Бітум, музика Бітум, афіші Бітум, реп Олександрія, український хіп-хоп">
+    <link rel="canonical" href="https://bitum.pp.ua/archive.html">
 
-    <title>Творче об'єднання - Бітум</title>
+    <title>Архів — Творче об'єднання «Бітум»</title>
 
-    <!-- Schema.org -->
+    <!-- Schema.org: Organization -->
     <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Творче об'єднання «Бітум»",
+      "url": "https://bitum.pp.ua/",
+      "foundingDate": "2003",
+      "numberOfEmployees": {
+        "@type": "QuantitativeValue",
+        "value": 6
+      },
+      "logo": "https://bitum.pp.ua/assets/img/bitum-logo.jpg",
+      "email": "bitum2003@gmail.com"
+    }
+    </script>
+
+    <!-- Schema.org: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
         {
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          "foundingDate": "2003",
-          "employees": "6",
-          "description": "Архів - тут ви зможете знайти архівну музику, світлини, афіші, згадки в газетах та інші архівні файли реп гурту БІТУМ за весь період творчості",
-          "url": "https://bitum.pp.ua/archive.html",
-          "logo": "https://bitum.pp.ua/assets/img/bitum-logo.jpg",
-          "email": "bitum2003@gmail.com",
-           "breadcrumb": {
-              "@type": "BreadcrumbList",
-              "itemListElement": [{
-                "@type": "ListItem",
-                "position": "1",
-                "name": "Головна",
-                "item": "https://bitum.pp.ua/"
-              },{
-                "@type": "ListItem",
-                "position": "5",
-                "name": "Фото",
-                "item": "https://bitum.pp.ua/archive.html"
-              }]
-          }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://bitum.pp.ua/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Архів",
+          "item": "https://bitum.pp.ua/archive.html"
         }
+      ]
+    }
     </script>
 
     <!-- CSS -->
     <link rel="stylesheet" href="./assets/css/style.css">
     <link rel="stylesheet" href="./assets/css/archive-tabs.css">
 
+    <!--favicon.ico-->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <meta name="apple-mobile-web-app-title" content="Бітум">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
     <style>
+        /* Loader */
         .wrapper-loader {
             position: fixed;
             inset: 0;
@@ -87,10 +112,8 @@
         #titleArchive {
             color: var(--color-indigo);
         }
-    </style>
 
-    <!-- FEEDBACK-->
-    <style>
+        /* Feedback */
         .feedback {
             display: flex;
             align-items: center;
@@ -179,21 +202,6 @@
             }
         }
     </style>
-    <!-- //FEEDBACK-->
-    
-    <!--favicon.ico-->
-    <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-
-    <meta name="apple-mobile-web-app-title" content="Бітум">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
-
 </head>
 
 <body>
@@ -209,8 +217,8 @@
             <div class="container">
                 <div class="header-inner">
                     <div id="logo" class="logo"></div>
-                    <button id="burgerMenu" class="burger-menu" aria-label="Open menu"></button>
-                    <nav class="nav">
+                    <button id="burgerMenu" class="burger-menu" aria-label="Відкрити меню"></button>
+                    <nav class="nav" aria-label="Головна навігація">
                         <ul id="navList" class="nav-list"></ul>
                     </nav>
                 </div>
@@ -225,7 +233,12 @@
 
                 <div class="row">
                     <div class="col ">
-                        <nav id="breadcrumbArchive"></nav>
+                        <nav id="breadcrumbArchive" aria-label="Хлібні крихти">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="index.html">Головна </a></li>
+                                <li class="breadcrumb-item active">Архів</li>
+                            </ol>
+                        </nav>
 
                         <div id="titleMainArchive" class="title-block">
                             <h1>Архів</h1>
@@ -280,12 +293,17 @@
     <script defer src="./assets/js/footer.js"></script>
     <script defer src="./assets/js/back-to-top.js"></script>
     <script defer src="./assets/js/scrollIndicator.js"></script>
-    <script defer src="./assets/libs/MD5/md5.js"></script>
 
+    <!-- loader -->
     <script>
         window.addEventListener('load', () => {
             const wrapperLoader = document.querySelector('.wrapper-loader');
+            if (!wrapperLoader) return;
+
             wrapperLoader.classList.add('fade');
+            wrapperLoader.addEventListener('transitionend', () => {
+                wrapperLoader.style.display = 'none';
+            }, { once: true });
         });
     </script>
 
