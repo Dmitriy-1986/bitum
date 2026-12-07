@@ -2,49 +2,55 @@
 <html lang="uk">
 
 <head>
-    <!-- bgcolor theme brozer-->
-    <meta name="msapplication-TileColor" content="#000">
-    <meta name="theme-color" content="#000">
-    <!-- end bgcolor theme -->
-
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="robots" content="index,follow">
 
-    <!-- Open Graph data-->
-    <meta property="og:site_name" content="Бітум">
-    <meta property="og:title" content="Творче об'єднання - Бітум">
+    <!-- Browser theme color-->
+    <meta name="msapplication-TileColor" content="#000000">
+    <meta name="theme-color" content="#000000">
+    <!-- //Browser theme color -->
+
+    <!-- Open Graph data -->
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="Творче об'єднання «Бітум»">
+    <meta property="og:title" content="Творче об'єднання «Бітум»">
     <meta property="og:description"
-        content="Бітум | Головна сторінка реп гурту з міста Олександрія, заснованого у 2003 році. Контакти: ✉ bitum2003@gmail.com">
+        content="Бітум — реп-гурт та творче об'єднання з міста Олександрія, засноване у 2003 році. Музика, фото, відео, преса та архів творчості.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://bitum.pp.ua/">
+    <meta property="og:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
+    <meta property="og:image:alt" content="Логотип творчого об'єднання «Бітум»">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
-    <meta property="og:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
-    <!--End Open Graph data-->
+    <!-- //Open Graph data -->
 
-    <meta name="title" content="Творче об'єднання - Бітум">
     <meta name="description"
         content="Бітум | Головна сторінка реп гурту з міста Олександрія, заснованого у 2003 році. Контакти: ✉ bitum2003@gmail.com">
     <meta name="keywords"
-        content="Бітум | Головна сторінка реп гурту з міста Олександрія, заснованого у 2003 році. Контакти: ✉ bitum2003@gmail.com">
+        content="Бітум реп, творче об'єднання Бітум, реп Олександрія, український хіп-хоп, музика Бітум">
+    <link rel="canonical" href="https://bitum.pp.ua/">
 
     <!-- Bing -->
     <meta name="msvalidate.01" content="492DDBB772C13B9D04579A94882DE8AB">
 
-    <title>Творче об'єднання - Бітум</title>
+    <title>Творче об'єднання «Бітум»</title>
 
-    <!-- Schema.org -->
+    <!-- Schema.org: Organization -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Творче об'єднання - Бітум",
-      "url": "https://bitum.pp.ua",
+      "name": "Творче об'єднання «Бітум»",
+      "url": "https://bitum.pp.ua/",
+      "foundingDate": "2003",
+      "numberOfEmployees": {
+        "@type": "QuantitativeValue",
+        "value": 6
+      },
       "logo": "https://bitum.pp.ua/assets/img/bitum-logo.jpg",
-      "description": "Бітум - реп гурт з міста Олександрія, заснований у 2003 році.",
+      "description": "Бітум — реп-гурт та творче об'єднання з міста Олександрія, засноване у 2003 році.",
       "email": "bitum2003@gmail.com"
     }
     </script>
@@ -52,9 +58,6 @@
     <!-- CSS -->
     <link rel="stylesheet" href="./assets/css/style.css">
     <link rel="stylesheet" href="./assets/libs/AOS/aos.css">
-
-    <!-- Canonical -->    
-    <link rel="canonical" href="https://bitum.pp.ua/">
 
     <style>
         .wrapper-loader {
@@ -88,24 +91,24 @@
     </style>
 
     <!--favicon.ico-->
-    <meta name="apple-mobile-web-app-title" content="Бітум">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="manifest" href="/site.webmanifest">
 
-     <meta name="mobile-web-app-capable" content="yes">
-     <meta name="apple-mobile-web-app-capable" content="yes"> 
-     <meta name="apple-mobile-web-app-status-bar-style" content="black"> 
+    <meta name="apple-mobile-web-app-title" content="Бітум">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
 </head>
 
 <body>
     <!-- Preloader -->
-    <div class="wrapper-loader">
+    <div class="wrapper-loader" aria-hidden="true">
         <div class="loader">
-            <img src="./assets/img/ajax-loader.gif" alt="Loading">
+            <img src="./assets/img/ajax-loader.gif" alt="">
         </div>
     </div>
 
@@ -113,13 +116,9 @@
         <div class="container-fluid">
             <div class="container">
                 <div class="header-inner">
-
-                    <!-- Logotype -->
-                    <div id="logo" class="logo"></div>
-                    <button id="burgerMenu" class="burger-menu" aria-label="Open menu"></button>
-
-                    <!-- Navigation Menu -->
-                    <nav class="nav">
+                    <div id="logo" class="logo"></div><!-- Logotype -->
+                    <button id="burgerMenu" class="burger-menu" aria-label="Відкрити меню"></button>
+                    <nav class="nav" aria-label="Головна навігація">
                         <ul id="navList" class="nav-list"></ul>
                     </nav>
 
@@ -128,14 +127,14 @@
         </div>
     </header>
 
-    <div class="header-background-img" >
+    <div class="header-background-img">
         <div class="parallax-logotype">
             <img class="bitum-logotype" src="./assets/img/new-bitum-logotype.png" alt="Logotype">
         </div>
 
         <!-- Scroll Down -->
         <div id="btnDown" class="scroll-indicator">
-            <img src="./assets/img/strelka.png" alt="Scroll Down">
+            <img src="./assets/img/strelka.png" alt="Прокрутити вниз">
         </div>
     </div>
 
@@ -147,7 +146,7 @@
             <div class="container">
 
                 <div>
-                    <h1 class="text-center">Творче об'єднання Бітум</h1>
+                    <h1 class="text-center">Творче об'єднання «Бітум»</h1>
                 </div>
 
                 <!-- About Us -->
@@ -160,7 +159,7 @@
                     </div>
                 </div>
 
-                 <!-- Feedback -->
+                <!-- Feedback -->
                 <div class="row block" style="margin: 50px 0 100px 0;">
                     <div class="col">
                         <div class="block-img" id="imgFeedback" data-aos="fade-down-left"></div>
@@ -169,8 +168,8 @@
                         <div class="block-content" id="contentFeedback"></div>
                     </div>
                 </div>
-                
-                
+
+
                 <!-- Music -->
                 <div class="row block">
                     <div class="col">
@@ -219,7 +218,7 @@
         </div>
     </main>
 
-    <!-- Main Content -->
+    <!-- Footer -->
     <footer>
         <div class="container">
             <div class="row">
@@ -236,31 +235,27 @@
         integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
 
     <!-- JavaScript -->
-    <script defer src="./assets/js/script.js"></script>
-    <script defer src="./assets/js/header-navigation.js"></script>
-    <script defer src="./assets/js/home-main.js"></script>
-    <script defer src="./assets/js/footer.js"></script>
-    <script defer src="./assets/js/back-to-top.js"></script>
-    <script defer src="./assets/js/scrollIndicator.js"></script>
-    <script defer src="./assets/js/scrollDown.js"></script>
-    <script defer src="./assets/libs/AOS/aos.js"></script>
-    <script defer src="./assets/js/aos-settings.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/header-navigation.js"></script>
+    <script src="./assets/js/home-main.js"></script>
+    <script src="./assets/js/footer.js"></script>
+    <script src="./assets/js/back-to-top.js"></script>
+    <script src="./assets/js/scrollIndicator.js"></script>
+    <script src="./assets/js/scrollDown.js"></script>
+    <script src="./assets/libs/AOS/aos.js"></script>
+    <script src="./assets/js/aos-settings.js"></script>
 
     <script>
         window.addEventListener('load', () => {
             const wrapperLoader = document.querySelector('.wrapper-loader');
+            if (!wrapperLoader) return;
+
             wrapperLoader.classList.add('fade');
+            wrapperLoader.addEventListener('transitionend', () => {
+                wrapperLoader.style.display = 'none';
+            }, { once: true });
         });
-    
-       if (window.location.pathname.endsWith('/index.html')) {
-           window.location.replace('/');
-       }
     </script>
 </body>
 
 </html>
-
-
-
-
-
