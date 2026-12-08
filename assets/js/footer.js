@@ -34,6 +34,9 @@
           </a>
         </li>
       </ul>
+      <div id="footerSitemap" class="footer-sitemap">
+        <a class="footer-sitemap-link" href="./sitemap.html">Карта сайту</a>
+      </div>
     `;
   }
 
