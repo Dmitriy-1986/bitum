@@ -38,6 +38,12 @@ a:visited {
   margin-bottom: 18px;
 }
 
+.pwa-install-wrap[hidden],
+#pwaInstallBtn[hidden],
+.pwa-install-btn[hidden] {
+  display: none !important;
+}
+
 .pwa-install-btn {
   display: inline-flex;
   align-items: center;
@@ -69,6 +75,13 @@ a:visited {
   transform: translateY(0);
 }
 
+.pwa-install-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+  transform: none;
+  filter: none;
+}
+
 .pwa-install-btn svg {
   width: 18px;
   height: 18px;
@@ -78,4 +91,12 @@ a:visited {
 
 .pwa-install-btn:hover svg {
   transform: translateY(1px);
+}
+
+@media (display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui) {
+  .pwa-install-wrap,
+  #pwaInstallBtn,
+  .pwa-install-btn {
+    display: none !important;
+  }
 }
