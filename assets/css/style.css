@@ -26,3 +26,26 @@ a:visited {
     width: auto;
 }
 
+/* BTN PWA */
+.pwa-install-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #e9b12d;
+  color: #171717;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s;
+}
+
+.pwa-install-btn:hover,
+.pwa-install-btn:focus-visible {
+  background: #f5c34e;
+  transform: translateY(-1px);
+}
