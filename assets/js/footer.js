@@ -5,7 +5,7 @@
 
   const btnShare = document.querySelector('#btnShare');
   if (btnShare) {
-    btnShare.innerHTML = `
+    btnShare.innerHTML = `<br><br>
       <h3>Поділитись сторінкою</h3>
       <ul class="share">
         <li class="social-btn">
