@@ -1,6 +1,6 @@
-const VERSION = 'v1';
+const VERSION = 'v2';
 const STATIC_CACHE = `bitum-static-${VERSION}`;
-const PAGES_CACHE = `bitum-pages-${VERSION}`; 
+const PAGES_CACHE = `bitum-pages-${VERSION}`;
 const MEDIA_CACHE = `bitum-media-${VERSION}`;
 
 const MAX_PAGES = 60;
@@ -43,7 +43,19 @@ const CORE_ASSETS = [
     '/assets/img/2-new-bitum-logotype.png',
     '/assets/img/new-bitum-logotype.png',
     '/assets/img/bitum-logo.jpg',
-    '/assets/img/ajax-loader.gif'
+    '/assets/img/ajax-loader.gif',
+    // Картинки для страницы «Контакти»
+    '/assets/img/icon-gmail.png',
+    '/assets/img/bitum-feedback.jpg',
+    // Обложки альбомов со страницы «Музика»
+    '/assets/img/обложка-альбом-тишина-не-спасет.jpg',
+    '/assets/img/обложка-здесь-нет-начала.jpg',
+    '/assets/img/vse_chto_v_nashih_silah.jpg',
+    '/assets/img/ne_albomnie.jpg',
+    '/assets/img/DIP-povesti-i-raskazy.jpg',
+    '/assets/img/wesp-cover-1.png',
+    '/assets/img/wesp-cover-2.png',
+    '/assets/img/wesp-cover-3.png'
 ];
 
 self.addEventListener('install', (event) => {
