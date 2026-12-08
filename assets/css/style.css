@@ -100,3 +100,21 @@ a:visited {
     display: none !important;
   }
 }
+
+/* Footer HTML Sitemap */
+.footer-sitemap {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.footer-sitemap-link {
+  color: #9ec5fe;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-sitemap-link:hover,
+.footer-sitemap-link:focus-visible {
+  color: #ffffff;
+}
+
