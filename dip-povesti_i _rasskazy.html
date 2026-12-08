@@ -2,39 +2,45 @@
 <html lang="uk">
 
 <head>
-    <!-- bgcolor theme brozer-->
-    <meta name="msapplication-TileColor" content="#000">
-    <meta name="theme-color" content="#000">
-    <!-- end bgcolor theme -->
-
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="robots" content="index,follow">
 
-    <!-- Open Graph data-->
-    <meta property="og:title" content="Творче об'єднання - Бітум">
+    <!-- Browser theme color -->
+    <meta name="msapplication-TileColor" content="#000000">
+    <meta name="theme-color" content="#000000">
+    <!-- //Browser theme color -->
+
+    <!-- Open Graph data -->
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="Творче об'єднання «Бітум»">
+    <meta property="og:title" content="DIP - Повести И Рассказы | Творче об'єднання «Бітум»">
     <meta property="og:description"
-        content="Бітум | DIP - Повести И Рассказы">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://bitum.pp.ua/">
+        content="Реліз DIP — Повести И Рассказы">
+    <meta property="og:type" content="music.album">
+    <meta property="og:url" content="https://bitum.pp.ua/dip-povesti_i%20_rasskazy.html">
+    <meta property="og:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
+    <meta property="og:image:alt" content="Логотип творчого об'єднання «Бітум»">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
-    <meta property="og:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
-    <!--End Open Graph data-->
+    <!-- //Open Graph data -->
 
-    <meta name="title" content="Творче об'єднання - Бітум">
+    <meta name="title" content="DIP - Повести И Рассказы | Творче об'єднання «Бітум»">
     <meta name="description"
         content="Бітум | DIP - Повести И Рассказы">
     <meta name="keywords"
-        content="Бітум | DIP - Повести И Рассказы">
+        content="Бітум, DIP, Повести И Рассказы, музика Бітум, реп">
+    <link rel="canonical" href="https://bitum.pp.ua/dip-povesti_i%20_rasskazy.html">
 
-    <title>Творче об'єднання - Бітум | DIP - Повести И Рассказы</title>
+    <title>DIP - Повести И Рассказы | Творче об'єднання «Бітум»</title>
 
     <!-- CSS -->
     <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel=stylesheet href="./assets/css/audio-player-style.css">
+    <link rel="stylesheet" href="./assets/css/audio-player-style.css">
 
     <style>
+        /* Loader */
         .wrapper-loader {
             position: fixed;
             inset: 0;
@@ -61,29 +67,72 @@
         }
     </style>
 
-    <!--favicon.ico-->
+    <!-- Schema.org: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Творче об'єднання «Бітум»",
+      "url": "https://bitum.pp.ua/",
+      "foundingDate": "2003",
+      "numberOfEmployees": {
+        "@type": "QuantitativeValue",
+        "value": 6
+      },
+      "logo": "https://bitum.pp.ua/assets/img/bitum-logo.jpg",
+      "email": "bitum2003@gmail.com"
+    }
+    </script>
+
+    <!-- Schema.org: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://bitum.pp.ua/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Музика",
+          "item": "https://bitum.pp.ua/music.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "DIP - Повести И Рассказы",
+          "item": "https://bitum.pp.ua/dip-povesti_i%20_rasskazy.html"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Favicons & Web App -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="manifest" href="/site.webmanifest">
 
     <meta name="apple-mobile-web-app-title" content="Бітум">
-    <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
 
     <script src="https://kit.fontawesome.com/8e05867fdd.js" crossorigin="anonymous"></script>
-    <!--<script src="https://kit.fontawesome.com/a062562745.js" crossorigin="anonymous"></script>-->
-
 </head>
 
 <body>
     <!-- Preloader -->
-    <div class="wrapper-loader">
+    <div class="wrapper-loader" aria-hidden="true">
         <div class="loader">
-            <img src="./assets/img/ajax-loader.gif" alt="Loading">
+            <img src="./assets/img/ajax-loader.gif" alt="">
         </div>
     </div>
 
@@ -93,8 +142,8 @@
             <div class="container">
                 <div class="header-inner">
                     <div id="logo" class="logo"></div>
-                    <button id="burgerMenu" class="burger-menu" aria-label="Open menu"></button>
-                    <nav class="nav">
+                    <button id="burgerMenu" class="burger-menu" aria-label="Відкрити меню"></button>
+                    <nav class="nav" aria-label="Головна навігація">
                         <ul id="navList" class="nav-list"></ul>
                     </nav>
                 </div>
@@ -107,11 +156,11 @@
         <div class="container-fluid">
             <div class="container">
 
-                <nav id="breadcrumbMusicAlbum">
+                <nav id="breadcrumbMusicAlbum" aria-label="Хлібні крихти">
                     <ol class="breadcrumb">
-                        <li class="breadcrumb-item"><a href="https://bitum.pp.ua/index.html">Головна</a></li>
-                        <li class="breadcrumb-item"><a href="https://bitum.pp.ua/music.html">Музика</a></li>
-                        <li class="breadcrumb-item active">Бітум | DIP - Повести И Рассказы</li>
+                        <li class="breadcrumb-item"><a href="./index.html">Головна</a></li>
+                        <li class="breadcrumb-item"><a href="./music.html">Музика</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Бітум | DIP - Повести И Рассказы</li>
                     </ol>
                 </nav>
 
@@ -121,7 +170,7 @@
                 <audio id="myAudio" ontimeupdate="onTimeUpdate()">
                     <source id="source-audio" src="https://bitum.pp.ua/assets/music/ne-albomnyye/1.Дощі.mp3"
                         type="audio/mpeg">
-                    Your browser does not support the audio element.
+                    Ваш браузер не підтримує аудіоелемент.
                 </audio>
 
                 <div class="player-ctn">
@@ -136,34 +185,35 @@
                     <div class="btn-ctn">
                         <div class="btn-action first-btn" onclick="previous()">
                             <div id="btn-faws-back">
-                                <i class='fas fa-step-backward'></i>
+                                <i class="fas fa-step-backward" aria-hidden="true"></i>
                             </div>
                         </div>
                         <div class="btn-action" onclick="rewind()">
                             <div id="btn-faws-rewind">
-                                <i class='fas fa-backward'></i>
+                                <i class="fas fa-backward" aria-hidden="true"></i>
                             </div>
                         </div>
                         <div class="btn-action" onclick="toggleAudio()">
                             <div id="btn-faws-play-pause">
-                                <i class='fas fa-play' id="icon-play"></i>
-                                <i class='fas fa-pause' id="icon-pause" style="display: none"></i>
+                                <i class="fas fa-play" id="icon-play" aria-hidden="true"></i>
+                                <i class="fas fa-pause" id="icon-pause" style="display: none" aria-hidden="true"></i>
                             </div>
                         </div>
                         <div class="btn-play" onclick="forward()">
                             <div id="btn-faws-forward">
-                                <i class='fas fa-forward'></i>
+                                <i class="fas fa-forward" aria-hidden="true"></i>
                             </div>
                         </div>
                         <div class="btn-action" onclick="next()">
                             <div id="btn-faws-next">
-                                <i class='fas fa-step-forward'></i>
+                                <i class="fas fa-step-forward" aria-hidden="true"></i>
                             </div>
                         </div>
                         <div class="btn-mute" id="toggleMute" onclick="toggleMute()">
                             <div id="btn-faws-volume">
-                                <i id="icon-vol-up" class='fas fa-volume-up'></i>
-                                <i id="icon-vol-mute" class='fas fa-volume-mute' style="display: none"></i>
+                                <i id="icon-vol-up" class="fas fa-volume-up" aria-hidden="true"></i>
+                                <i id="icon-vol-mute" class="fas fa-volume-mute" style="display: none"
+                                    aria-hidden="true"></i>
                             </div>
                         </div>
                     </div>
@@ -187,17 +237,22 @@
     </footer>
 
     <!-- JavaScript -->
-    <script defer src="./assets/js/script.js"></script>
-    <script defer src="./assets/js/header-navigation.js"></script>
-    <script defer src="./assets/js/dip-povesti_i _rasskazy.js"></script>
-    <script defer src="./assets/js/footer.js"></script>
-    <script defer src="./assets/js/back-to-top.js"></script>
-    <script defer src="./assets/js/scrollIndicator.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/header-navigation.js"></script>
+    <script src="./assets/js/dip-povesti_i _rasskazy.js"></script>
+    <script src="./assets/js/footer.js"></script>
+    <script src="./assets/js/back-to-top.js"></script>
+    <script src="./assets/js/scrollIndicator.js"></script>
 
     <script>
         window.addEventListener('load', () => {
             const wrapperLoader = document.querySelector('.wrapper-loader');
+            if (!wrapperLoader) return;
+
             wrapperLoader.classList.add('fade');
+            wrapperLoader.addEventListener('transitionend', () => {
+                wrapperLoader.style.display = 'none';
+            }, { once: true });
         });
     </script>
 
