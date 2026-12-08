@@ -2,53 +2,59 @@
 <html lang="uk">
 
 <head>
-    <!-- bgcolor theme brozer-->
-    <meta name="msapplication-TileColor" content="#000">
-    <meta name="theme-color" content="#000">
-    <!-- end bgcolor theme -->
-
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="robots" content="index,follow">
 
-    <!-- Open Graph data-->
-    <meta property="og:title" content="Творче об'єднання - Бітум">
-    <meta property="og:description" content="Бітум | Фото">
+    <!-- Browser theme color -->
+    <meta name="msapplication-TileColor" content="#000000">
+    <meta name="theme-color" content="#000000">
+    <!-- //Browser theme color -->
+
+    <!-- Open Graph data -->
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="Творче об'єднання «Бітум»">
+    <meta property="og:title" content="Бердянськ Водокрут 2006–2007 | Творче об'єднання «Бітум»">
+    <meta property="og:description"
+        content="Фотографії з фестивалю «Водокрут» у Бердянську (2006–2007) — творче об'єднання «Бітум».">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://bitum.pp.ua/">
+    <meta property="og:url" content="https://bitum.pp.ua/berdiansk_vodokrut_2006_2007.html">
+    <meta property="og:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
+    <meta property="og:image:alt" content="Логотип творчого об'єднання «Бітум»">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
-    <meta property="og:image" content="https://bitum.pp.ua/assets/img/bitum-logo.jpg">
-    <!--End Open Graph data-->
+    <!-- //Open Graph data -->
 
-    <meta name="title" content="Творче об'єднання - Бітум">
-    <meta name="description" content="Бітум | Фото">
-    <meta name="keywords" content="Бітум | Фото">
+    <meta name="description"
+        content="Фотографії з поїздки «Бердянськ Водокрут 2006–2007» реп-гурту та творчого об'єднання «Бітум» з Олександрії.">
+    <meta name="keywords"
+        content="Бітум реп, Бердянськ, Водокрут 2006 2007, фото Бітум реп, творче об'єднання Бітум, реп">
+    <link rel="canonical" href="https://bitum.pp.ua/berdiansk_vodokrut_2006_2007.html">
 
-    <title>Творче об'єднання - Бітум | Фото</title>
+    <title>Бердянськ Водокрут 2006–2007 | Творче об'єднання «Бітум»</title>
 
     <!-- CSS -->
     <link rel="stylesheet" href="./assets/css/style.css">
 
     <style>
-        /* Grid */
+        /* Grid Gallery */
         .gg-box {
-            display: -ms-grid;
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
             grid-auto-rows: 200px;
             grid-auto-flow: dense;
-            grid-gap: 8px;
+            gap: 8px;
         }
 
         .gg-element img {
-            -o-object-fit: cover;
             object-fit: cover;
             cursor: pointer;
             width: 100%;
             height: 100%;
             background: rgba(255, 255, 255, 0.02);
             border-radius: 10px;
+            transition: opacity 0.2s ease;
         }
 
         .gg-element img:hover {
@@ -57,11 +63,9 @@
 
         #gg-screen {
             position: fixed;
+            inset: 0;
             width: 100%;
             height: 100%;
-            z-index: 1;
-            top: 0;
-            left: 0;
             display: none;
             background: rgba(255, 255, 255, 0.85);
             z-index: 9999;
@@ -70,14 +74,8 @@
 
         #gg-screen .gg-image {
             height: 100%;
-            display: -webkit-inline-box;
-            display: -ms-inline-flexbox;
             display: inline-flex;
-            -webkit-box-pack: center;
-            -ms-flex-pack: center;
             justify-content: center;
-            -webkit-box-align: center;
-            -ms-flex-align: center;
             align-items: center;
         }
 
@@ -94,56 +92,41 @@
             color: #222;
             border-radius: 50%;
             text-align: center;
-            vertical-align: middle;
             display: inline-block;
             cursor: pointer;
-            -o-transition: all .4s ease;
-            -webkit-transition: all .4s ease;
-            transition: all .4s ease;
+            transition: all 0.4s ease;
             font-size: 25px;
             border: 1px solid rgba(0, 0, 0, 0.05);
-            -webkit-box-sizing: border-box;
             box-sizing: border-box;
         }
 
         .gg-bt:hover {
             background: rgba(255, 255, 255, 0.8);
-            border: 1px solid rgba(0, 0, 0, 0.5);
+            border-color: rgba(0, 0, 0, 0.5);
         }
 
         .gg-close {
             position: fixed;
             top: 0.5em;
+            right: 0.5em;
             line-height: 36px;
         }
 
-        .gg-close,
-        .gg-nxt {
-            right: 0.5em;
-        }
-
-        .gg-prev {
-            left: 0.5em;
-        }
-
-        .gg-prev,
         .gg-nxt {
             position: fixed;
+            right: 0.5em;
             bottom: 50%;
             line-height: 32px;
         }
 
-        @media (min-width:478px) {
-            .gg-element:nth-child(1n) {
-                grid-column: span 1;
-                grid-row: span 1;
-            }
+        .gg-prev {
+            position: fixed;
+            left: 0.5em;
+            bottom: 50%;
+            line-height: 32px;
+        }
 
-            .gg-element:nth-child(2n) {
-                grid-column: span 1;
-                grid-row: span 1;
-            }
-
+        @media (min-width: 478px) {
             .gg-element:nth-child(3n) {
                 grid-column: span 2;
                 grid-row: span 2;
@@ -155,23 +138,23 @@
             }
         }
 
-        @media(max-width:768px) {
+        @media (max-width: 768px) {
             .gg-box {
-                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
                 grid-auto-rows: 250px;
-                grid-gap: 6px;
+                gap: 6px;
             }
         }
 
-        @media(max-width: 450px) {
+        @media (max-width: 450px) {
             .gg-box {
-                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
                 grid-auto-rows: 200px;
-                grid-gap: 4px;
+                gap: 4px;
             }
         }
 
-        /*  Loader */
+        /* Loader */
         .wrapper-loader {
             position: fixed;
             inset: 0;
@@ -198,24 +181,23 @@
         }
     </style>
 
-    <!--favicon.ico-->
+    <!-- Favicons & Web App -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="manifest" href="/site.webmanifest">
 
     <meta name="apple-mobile-web-app-title" content="Бітум">
-    <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
-    
 </head>
 <!-- Preloader -->
-<div class="wrapper-loader">
+<div class="wrapper-loader" aria-hidden="true">
     <div class="loader">
-        <img src="./assets/img/ajax-loader.gif" alt="Loading">
+        <img src="./assets/img/ajax-loader.gif" alt="">
     </div>
 </div>
 
@@ -223,9 +205,9 @@
     <div class="container-fluid">
         <div class="container">
             <div class="header-inner">
-                <div id="logo" class="logo"></div>
-                <button id="burgerMenu" class="burger-menu" aria-label="Open menu"></button>
-                <nav class="nav">
+                <div id="logo" class="logo"></div><!-- Logotype -->
+                <button id="burgerMenu" class="burger-menu" aria-label="Відкрити меню"></button>
+                <nav class="nav" aria-label="Головна навігація">
                     <ul id="navList" class="nav-list"></ul>
                 </nav>
             </div>
@@ -239,217 +221,154 @@
         <div class="container">
 
             <div class="row">
-                <div class="col ">
+                <div class="col">
 
-                    <nav id="breadcrumbMusicAlbum">
+                    <nav id="breadcrumbMusicAlbum" aria-label="Хлібні крихти">
                         <ol class="breadcrumb">
                             <li class="breadcrumb-item"><a href="index.html">Головна</a></li>
                             <li class="breadcrumb-item"><a href="gallery.html">Фото</a></li>
-
-                            <li class="breadcrumb-item active">Бердянськ Водокрут 2006 - 2007</li>
+                            <li class="breadcrumb-item active" aria-current="page">Бердянськ Водокрут 2006–2007</li>
                         </ol>
                     </nav>
 
                     <div id="titleMainArchive" class="title-block">
-                        <h1>Бердянськ Водокрут 2006 - 2007</h1>
+                        <h1>Бердянськ Водокрут 2006–2007</h1>
                     </div>
 
                     <div id="gg-screen"></div>
 
                     <div class="gg-box">
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (1).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (2).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (3).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (4).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (5).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (6).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (7).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (8).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (9).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (10).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (11).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (12).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (13).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (14).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (15).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (17).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (16).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (18).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (19).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (20).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (21).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (22).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (23).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (24).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (25).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (26).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (27).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (28).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (29).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (30).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (31).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (32).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (33).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (34).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (35).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (36).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (37).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (38).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (39).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (40).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (41).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (42).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (43).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (44).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (45).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (46).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (47).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (48).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (49).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (50).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (51).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (52).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (53).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (54).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (55).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (56).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (57).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (58).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (59).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (60).JPG">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (61).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (62).jpg">
-                        </div>
-                        <div class="gg-element">
-                            <img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (63).jpg">
-                        </div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (1).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 1" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (2).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 2" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (3).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 3" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (4).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 4" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (5).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 5" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (6).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 6" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (7).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 7" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (8).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 8" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (9).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 9" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (10).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 10" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (11).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 11" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (12).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 12" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (13).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 13" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (14).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 14" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (15).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 15" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (17).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 17" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (16).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 16" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (18).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 18" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (19).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 19" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (20).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 20" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (21).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 21" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (22).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 22" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (23).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 23" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (24).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 24" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (25).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 25" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (26).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 26" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (27).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 27" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (28).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 28" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (29).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 29" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (30).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 30" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (31).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 31" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (32).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 32" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (33).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 33" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (34).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 34" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (35).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 35" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (36).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 36" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (37).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 37" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (38).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 38" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (39).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 39" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (40).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 40" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (41).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 41" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (42).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 42" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (43).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 43" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (44).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 44" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (45).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 45" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (46).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 46" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (47).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 47" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (48).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 48" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (49).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 49" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (50).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 50" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (51).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 51" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (52).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 52" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (53).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 53" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (54).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 54" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (55).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 55" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (56).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 56" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (57).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 57" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (58).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 58" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (59).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 59" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (60).JPG"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 60" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (61).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 61" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (62).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 62" loading="lazy"></div>
+                        <div class="gg-element"><img src="./assets/img/vodokrut_2006_2007/vodokrut_2006_2007 (63).jpg"
+                                alt="Бердянськ Водокрут 2006–2007 — фото 63" loading="lazy"></div>
                     </div>
 
                 </div>
             </div>
+
         </div>
     </div>
 </article>
@@ -469,20 +388,24 @@
 <script src="./assets/libs/jquery/jquery-3.6.4.min.js"></script>
 
 <!-- JavaScript -->
-<script defer src="./assets/js/script.js"></script>
-<script defer src="./assets/js/header-navigation.js"></script>
+<script src="./assets/js/script.js"></script>
+<script src="./assets/js/header-navigation.js"></script>
 <script src="./assets/js/grid-gallery.min.js"></script>
-<script defer src="./assets/js/footer.js"></script>
-<script defer src="./assets/js/back-to-top.js"></script>
-<script defer src="./assets/js/scrollIndicator.js"></script>
+<script src="./assets/js/footer.js"></script>
+<script src="./assets/js/back-to-top.js"></script>
+<script src="./assets/js/scrollIndicator.js"></script>
 
 <script>
     window.addEventListener('load', () => {
         const wrapperLoader = document.querySelector('.wrapper-loader');
+        if (!wrapperLoader) return;
+
         wrapperLoader.classList.add('fade');
+        wrapperLoader.addEventListener('transitionend', () => {
+            wrapperLoader.style.display = 'none';
+        }, { once: true });
     });
 </script>
-
 </body>
 
 </html>
