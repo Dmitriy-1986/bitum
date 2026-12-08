@@ -20,3 +20,8 @@ a:focus,
 a:visited {
     text-decoration: none;
 }
+
+.block-content .btn {
+    align-self: flex-start;
+    width: auto;
+}
