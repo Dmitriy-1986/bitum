@@ -50,11 +50,43 @@
 
   let deferredPrompt = null;
 
+  function isStandaloneApp() {
+    return (
+      window.matchMedia('(display-mode: standalone)').matches ||
+      window.matchMedia('(display-mode: fullscreen)').matches ||
+      window.matchMedia('(display-mode: minimal-ui)').matches ||
+      window.navigator.standalone === true
+    );
+  }
+
   function getInstallButton() {
     return document.querySelector('#pwaInstallBtn');
   }
 
+  function setInstallVisibility(visible) {
+    const btn = getInstallButton();
+    const wrap = btn?.closest('.pwa-install-wrap');
+
+    if (isStandaloneApp()) {
+      visible = false;
+    }
+
+    if (btn) {
+      btn.hidden = !visible;
+      btn.style.display = visible ? '' : 'none';
+    }
+    if (wrap) {
+      wrap.hidden = !visible;
+      wrap.style.display = visible ? '' : 'none';
+    }
+  }
+
   function mountInstallButton() {
+    if (isStandaloneApp()) {
+      setInstallVisibility(false);
+      return;
+    }
+
     if (getInstallButton()) return;
 
     const btnShareEl = document.querySelector('#btnShare');
@@ -66,12 +98,15 @@
 
     const wrap = document.createElement('div');
     wrap.className = 'pwa-install-wrap pwa-install-wrap--top';
+    wrap.hidden = true;
+    wrap.style.display = 'none';
 
     const btn = document.createElement('button');
     btn.id = 'pwaInstallBtn';
     btn.type = 'button';
     btn.className = 'pwa-install-btn';
     btn.hidden = true;
+    btn.style.display = 'none';
     btn.innerHTML = `
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M12 3v12"></path>
@@ -91,10 +126,14 @@
         const { outcome } = await deferredPrompt.userChoice;
         if (outcome === 'accepted') {
           console.log('PWA встановлено');
+          deferredPrompt = null;
+          setInstallVisibility(false);
+        } else {
+          btn.disabled = false;
         }
-      } finally {
+      } catch (_) {
         deferredPrompt = null;
-        btn.hidden = true;
+        setInstallVisibility(false);
         btn.disabled = false;
       }
     });
@@ -106,22 +145,41 @@
     } else {
       container.prepend(wrap);
     }
+
+    if (deferredPrompt) {
+      setInstallVisibility(true);
+    }
   }
 
   window.addEventListener('beforeinstallprompt', (event) => {
     event.preventDefault();
-    deferredPrompt = event;
 
+    if (isStandaloneApp()) {
+      deferredPrompt = null;
+      setInstallVisibility(false);
+      return;
+    }
+
+    deferredPrompt = event;
     mountInstallButton();
-    const btn = getInstallButton();
-    if (btn) btn.hidden = false;
+    setInstallVisibility(true);
   });
 
   window.addEventListener('appinstalled', () => {
     deferredPrompt = null;
-    const btn = getInstallButton();
-    if (btn) btn.hidden = true;
+    setInstallVisibility(false);
   });
+
+  // Если режим отображения окна изменился на standalone на лету
+  const standaloneMedia = window.matchMedia('(display-mode: standalone)');
+  if (standaloneMedia.addEventListener) {
+    standaloneMedia.addEventListener('change', (e) => {
+      if (e.matches) {
+        deferredPrompt = null;
+        setInstallVisibility(false);
+      }
+    });
+  }
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', mountInstallButton);
