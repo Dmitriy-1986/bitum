@@ -55,21 +55,31 @@
   }
 
   function mountInstallButton() {
+    if (getInstallButton()) return;
+
+    const btnShareEl = document.querySelector('#btnShare');
     const container =
-      document.querySelector('#footerContent') ||
+      btnShareEl?.parentElement ||
       document.querySelector('footer .col') ||
       document.querySelector('footer');
-    if (!container || getInstallButton()) return;
+    if (!container) return;
 
     const wrap = document.createElement('div');
-    wrap.className = 'pwa-install-wrap';
+    wrap.className = 'pwa-install-wrap pwa-install-wrap--top';
 
     const btn = document.createElement('button');
     btn.id = 'pwaInstallBtn';
     btn.type = 'button';
     btn.className = 'pwa-install-btn';
     btn.hidden = true;
-    btn.textContent = 'Встановити додаток (офлайн)';
+    btn.innerHTML = `
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v12"></path>
+        <path d="m7 10 5 5 5-5"></path>
+        <path d="M5 21h14"></path>
+      </svg>
+      <span>Web-додаток</span>
+    `;
 
     btn.addEventListener('click', async () => {
       if (!deferredPrompt) return;
@@ -90,7 +100,12 @@
     });
 
     wrap.appendChild(btn);
-    container.appendChild(wrap);
+
+    if (btnShareEl && btnShareEl.parentElement === container) {
+      container.insertBefore(wrap, btnShareEl);
+    } else {
+      container.prepend(wrap);
+    }
   }
 
   window.addEventListener('beforeinstallprompt', (event) => {
