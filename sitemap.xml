@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-   <!-- Главная -->
+   <!-- Головна -->
    <url>
       <loc>https://bitum.pp.ua/</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>weekly</changefreq>
       <priority>1.0</priority>
    </url>
 
-   <!-- О нас -->
+   <!-- Про нас -->
    <url>
       <loc>https://bitum.pp.ua/about-us.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
@@ -20,15 +20,15 @@
    <!-- Відгуки -->
    <url>
       <loc>https://bitum.pp.ua/reviews.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
 
-   <!-- Музыка -->
+   <!-- Музика -->
    <url>
       <loc>https://bitum.pp.ua/music.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.9</priority>
    </url>
@@ -36,7 +36,7 @@
    <!-- Тишина не спасет -->
    <url>
       <loc>https://bitum.pp.ua/tishina-ne-spaset.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
@@ -44,7 +44,7 @@
    <!-- Здесь нет начала -->
    <url>
       <loc>https://bitum.pp.ua/zdes-net-nachala.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
@@ -52,7 +52,7 @@
    <!-- Не названный -->
    <url>
       <loc>https://bitum.pp.ua/ne-nazvannyy.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
@@ -60,73 +60,203 @@
    <!-- Не альбомные -->
    <url>
       <loc>https://bitum.pp.ua/ne-albomnyye.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
 
-   <!-- Галерея -->
+   <!-- DIP - Повести И Рассказы -->
+   <url>
+      <loc>https://bitum.pp.ua/dip-povesti_i%20_rasskazy.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+   </url>
+
+   <!-- Wasp - Как это дорого -->
+   <url>
+      <loc>https://bitum.pp.ua/Wasp-Kak-Eto-Dorogo.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+   </url>
+
+   <!-- Wasp - Постскриптум -->
+   <url>
+      <loc>https://bitum.pp.ua/Wasp-Postskriptum.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+   </url>
+
+   <!-- Yura WasP & Max BoyLook - MC & DJ (EP) -->
+   <url>
+      <loc>https://bitum.pp.ua/W-Yura_WasP_&amp;_Max_BoyLook-MC_&amp;_DJ_(EP).html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+   </url>
+
+   <!-- Галерея (фотозвіти та фотосесії) -->
    <url>
       <loc>https://bitum.pp.ua/gallery.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
+   <url>
+      <loc>https://bitum.pp.ua/den_molodi_olexandriya_2004.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/persha_fotosesiya_bitum_2004.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/pershiy_rap_fest_v_olexandrii_2004.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/vistup_v_clubi_olexandriya_2004.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/na_radio_2005.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/nam_2_roki_olexandriya_12_08_2005.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/studvesna_dnipro_diit_2005.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/berdiansk_vodokrut_2006_2007.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/berdiansk_vodokrut_2006_screenshot.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/berdiansk_vodokrut_2007_screenshot.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/kharkiv_club_fort.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/kharkiv_studio_b_w_2006.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/poltavskiy_shlyah-poltava_2006.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/represent_dneprodzerzhinsk_2007.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/fotosessiya_oneal_max_dnipro_25_08_2009.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/inshy_vistupi.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/neoficiyni_foto.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/obkladinki_postery_inshe.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.5</priority>
+   </url>
 
-   <!-- Архив -->
+   <!-- Архів та категорії -->
    <url>
       <loc>https://bitum.pp.ua/archive.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
-
-   <!-- Категория афиши -->
    <url>
       <loc>https://bitum.pp.ua/katehoriia-afishy.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.6</priority>
    </url>
-
-   <!-- Категория прессы -->
    <url>
       <loc>https://bitum.pp.ua/katehoriia-presy.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.6</priority>
    </url>
-
-   <!-- Категория грамоты -->
    <url>
       <loc>https://bitum.pp.ua/katehoriia-hramoty.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.6</priority>
    </url>
-
-   <!-- Категория видео -->
    <url>
       <loc>https://bitum.pp.ua/katehoriia-video.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.6</priority>
    </url>
 
-   <!-- Категория фото -->
-   <url>
-      <loc>https://bitum.pp.ua/katehoriia-photo.html</loc>
-      <lastmod>2026-01-15</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.6</priority>
-   </url>
-
-   <!-- Контакты -->
+   <!-- Контакти та політика конфіденційності -->
    <url>
       <loc>https://bitum.pp.ua/contacts.html</loc>
-      <lastmod>2026-01-15</lastmod>
+      <lastmod>2026-12-08</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://bitum.pp.ua/privacy.html</loc>
+      <lastmod>2026-12-08</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.3</priority>
    </url>
 
 </urlset>
