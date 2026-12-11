@@ -91,7 +91,7 @@ body.menu-open {
         display: none;
     }
 
-    .nav.menu-show {
+        .nav.menu-show {
         display: -webkit-box;
         display: -ms-flexbox;
         display: flex;
@@ -107,11 +107,12 @@ body.menu-open {
         -webkit-box-pack: center;
             -ms-flex-pack: center;
                 justify-content: center;
+        background-color: var(--color-light);
         background-image:
-            -webkit-linear-gradient(rgba(10, 8, 16, 0.55), rgba(10, 8, 16, 0.65)),
+            -webkit-linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.78)),
             url("/assets/img/bg-mob-menu-black-white.jpg");
         background-image:
-            linear-gradient(rgba(10, 8, 16, 0.55), rgba(10, 8, 16, 0.65)),
+            linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.78)),
             url("/assets/img/bg-mob-menu-black-white.jpg");
         background-size: cover;
         background-position: center;
@@ -138,9 +139,9 @@ body.menu-open {
         margin: 0;
     }
 
-    .nav.menu-show ul a,
+        .nav.menu-show ul a,
     .nav.menu-show.is-sticky a {
-        color: var(--color-light);
+        color: #111111;
         font-size: 1.25rem;
         line-height: 1.6;
         letter-spacing: 0.08em;
@@ -150,4 +151,5 @@ body.menu-open {
     .nav.menu-show ul .active-nav a {
         color: var(--color-indigo);
     }
+
 }
