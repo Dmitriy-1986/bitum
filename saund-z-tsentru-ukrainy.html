@@ -151,6 +151,73 @@
             margin-bottom: 8px;
             line-height: 1.55;
         }
+        
+        /* Offline event photo */
+        .event-feature {
+            margin: 36px auto 32px;
+            text-align: center;
+        }
+
+        .event-feature__eyebrow {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 0 auto 14px;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #171717;
+        }
+
+        .event-feature__eyebrow::before {
+            content: "";
+            width: 18px;
+            height: 3px;
+            background-color: #e9b12d;
+            border-radius: 2px;
+        }
+
+        .event-feature__figure {
+            margin: 0 auto;
+            max-width: 860px;
+        }
+
+        .event-feature__frame {
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+        }
+
+        .event-feature__frame img {
+            display: block;
+            width: 100%;
+            height: auto;
+            transition: transform 0.35s ease;
+        }
+
+        .event-feature__frame:hover img {
+            transform: scale(1.015);
+        }
+
+        .event-feature__caption {
+            margin: 12px auto 0;
+            max-width: 680px;
+            font-size: 0.94rem;
+            line-height: 1.5;
+            color: #555;
+            text-align: center;
+        }
+
+        @media (max-width: 650px) {
+            .event-feature {
+                margin: 28px auto 24px;
+            }
+
+            .event-feature__caption {
+                font-size: 0.88rem;
+            }
+        }
+
          /* Feedback */
         .feedback {
             display: flex;
@@ -352,7 +419,22 @@
                     Олександрії — про МС і локальні гурти, райтерів, брейкерів та хіп-хоперів, минуле й сучасне
                     українського хіп-хопу з центру України.
                 </p>
-
+                
+               <!-- Фото з офлайн-заходу -->
+                <section class="event-feature" aria-label="Офлайн-зустріч в Олександрії">
+                    <h2 class="event-feature__eyebrow">Офлайн-зустріч в Олександрії</h2>
+                    <figure class="event-feature__figure">
+                        <div class="event-feature__frame">
+                            <img src="./assets/img/saund-offline-oleksandriia.JPG"
+                                alt="Учасники та гості офлайн-зустрічі в Олександрії тримають афішу проєкту Саунд з центру України"
+                                loading="lazy">
+                        </div>
+                        <figcaption class="event-feature__caption">
+                            Жива зустріч учасників та гостей після виходу циклу «Саунд з центру України».
+                        </figcaption>
+                    </figure>
+                </section>
+                
                 <section class="series-list" aria-label="Огляд серій циклу">
 
                     <!-- Серія 1 -->
