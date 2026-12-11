@@ -1,4 +1,4 @@
-const VERSION = 'v4';
+const VERSION = 'v5';
 const STATIC_CACHE = `bitum-static-${VERSION}`;
 const PAGES_CACHE = `bitum-pages-${VERSION}`;
 const MEDIA_CACHE = `bitum-media-${VERSION}`;
@@ -15,6 +15,7 @@ const PRECACHE_ASSETS = [
   '/music.html',
   '/gallery.html',
   '/archive.html',
+  '/sitemap.html',
   '/contacts.html',
   '/reviews.html',
   '/privacy.html',
@@ -36,6 +37,7 @@ const PRECACHE_ASSETS = [
   '/katehoriia-photo.html',
   '/katehoriia-presy.html',
   '/katehoriia-video.html',
+  '/saund-z-tsentru-ukrainy.html',
 
   // Страницы фотосессий, выступлений и скриншотов
   '/berdiansk_vodokrut_2006_2007.html',
