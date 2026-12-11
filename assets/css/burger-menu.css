@@ -57,6 +57,12 @@
 }
 */
 
+/* Блокируем прокрутку страницы, когда открыто мобильное меню */
+body.menu-open {
+    overflow: hidden;
+    touch-action: none;
+}
+
 @media (max-width: 768px) {
     .burger-menu {
         display: block;
@@ -93,6 +99,8 @@
         inset: 0;
         z-index: 10;
         padding: 20px;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
         -webkit-box-align: center;
             -ms-flex-align: center;
                 align-items: center;
