@@ -1,7 +1,7 @@
 /**
 * Burger Menu
 */
-
+/*
 @media (max-width: 768px) {
     .burger-menu {
         display: block;
@@ -53,5 +53,83 @@
 
     .is-sticky a {
         color: var(--color-dark);
+    }
+}
+*/
+@media (max-width: 768px) {
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+
+    .burger-menu {
+        display: block;
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 20; /* выше открытого меню, чтобы крестик был доступен */
+        background: transparent;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+    }
+
+    .burger-menu::after {
+        content: url(".././img/open.png");
+        display: block;
+    }
+
+    /* Когда меню открыто — на кнопку вешаем класс menu-show */
+    .burger-menu.menu-show::after {
+        content: url(".././img/close.png");
+        display: block;
+    }
+
+    /* По умолчанию на мобилке навигация скрыта */
+    .nav {
+        display: none;
+    }
+
+    /* Когда на .nav вешается .menu-show — показываем полноэкранный оверлей */
+    .nav.menu-show {
+        display: flex;
+        position: fixed;
+        inset: 0; /* top/right/bottom/left: 0 */
+        z-index: 10;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background-image:
+            linear-gradient(rgba(10, 8, 16, 0.55), rgba(10, 8, 16, 0.65)),
+            url("/assets/img/bg-mob-menu.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .nav.menu-show ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav.menu-show ul li {
+        margin: 0;
+    }
+
+    /* Перебиваем .is-sticky a и задаём белый цвет пунктам в открытом меню */
+    .nav.menu-show ul a,
+    .nav.menu-show.is-sticky a {
+        color: var(--color-light);
+        font-size: 1.25rem;
+        letter-spacing: 0.08em;
+    }
+
+    /* Активный пункт — фиолетовый, как «ГОЛОВНА» на макете */
+    .nav.menu-show ul a.active-nav,
+    .nav.menu-show ul .active-nav a {
+        color: var(--color-indigo);
     }
 }
