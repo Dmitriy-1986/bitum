@@ -88,6 +88,115 @@
         iframe {
             width: 100%;
         }
+        /* Saund */
+        .archive-video-promo {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            background-color: #212529;
+            padding: 24px 30px;
+            margin: 24px 0;
+            border-radius: 6px;
+            color: #d6d9dc;
+            box-sizing: border-box;
+        }
+
+        .archive-video-promo__media {
+            flex: 0 0 280px;
+            width: 280px;
+            min-width: 0;
+            border-radius: 4px;
+            overflow: hidden;
+            background-color: #111;
+        }
+
+        .archive-video-promo__media a {
+            display: block;
+            width: 100%;
+        }
+
+        .archive-video-promo__media img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+
+        .archive-video-promo__content {
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+
+        .archive-video-promo__title {
+            margin: 0 0 10px;
+            font-size: 1.65rem;
+            font-weight: 600;
+            color: #f3b329;
+            line-height: 1.25;
+            overflow-wrap: break-word;
+        }
+
+        .archive-video-promo__text {
+            margin: 0 0 18px;
+            font-size: 0.98rem;
+            line-height: 1.5;
+            color: #d6d9dc;
+            overflow-wrap: break-word;
+        }
+
+        .archive-video-promo__btn {
+            display: inline-block;
+            padding: 10px 22px;
+            background-color: #f3b329;
+            color: #1a1d20;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .archive-video-promo__btn:hover,
+        .archive-video-promo__btn:focus-visible {
+            background-color: #ffca47;
+            color: #111;
+        }
+
+        @media (max-width: 768px) {
+            .archive-video-promo {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 18px 16px;
+                gap: 16px;
+                margin: 18px 0;
+            }
+
+            .archive-video-promo__media {
+                flex: none;
+                width: 100%;
+            }
+
+            .archive-video-promo__content {
+                width: 100%;
+            }
+
+            .archive-video-promo__title {
+                font-size: 1.35rem;
+                margin-bottom: 8px;
+            }
+
+            .archive-video-promo__text {
+                font-size: 0.94rem;
+                line-height: 1.48;
+                margin-bottom: 16px;
+            }
+
+            .archive-video-promo__btn {
+                display: inline-block;
+                width: auto;
+            }
+        }
     </style>
 
     <!-- Favicons & Web App -->
@@ -247,6 +356,27 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- Саунд з центру України, архів -->
+                <section class="archive-video-promo" aria-label="Саунд з центру України">
+                    <div class="archive-video-promo__media">
+                        <a href="./saund-z-tsentru-ukrainy.html"
+                            aria-label="Перейти до відеоархіву «Саунд з центру України»">
+                            <img src="./assets/img/saund-z-tsentru-ukrainy.webp"
+                                alt="Саунд з центру України — цикл мініфільмів">
+                        </a>
+                    </div>
+                    <div class="archive-video-promo__content">
+                        <h2 class="archive-video-promo__title">Саунд з центру України</h2>
+                        <p class="archive-video-promo__text">
+                            Цикл із 5 документальних мініфільмів про історію розвитку хіп-хоп культури Олександрії: МС,
+                            гурт «Бітум», брейкери, райтери та живі спогади учасників руху.
+                        </p>
+                        <a href="./saund-z-tsentru-ukrainy.html" class="archive-video-promo__btn">
+                            Дивитись усі 5 серій
+                        </a>
+                    </div>
+                </section>
 
                 <!-- Contacts -->
                 <div class="row block">
