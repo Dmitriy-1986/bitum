@@ -57,19 +57,15 @@
 }
 */
 @media (max-width: 768px) {
-    *, *::before, *::after {
-        box-sizing: border-box;
-    }
-
     .burger-menu {
         display: block;
         position: fixed;
         top: 20px;
         right: 20px;
-        z-index: 20; /* выше открытого меню, чтобы крестик был доступен */
-        background: transparent;
+        z-index: 20;
         border: none;
         padding: 0;
+        background: transparent;
         cursor: pointer;
     }
 
@@ -78,26 +74,32 @@
         display: block;
     }
 
-    /* Когда меню открыто — на кнопку вешаем класс menu-show */
     .burger-menu.menu-show::after {
         content: url(".././img/close.png");
         display: block;
     }
 
-    /* По умолчанию на мобилке навигация скрыта */
     .nav {
         display: none;
     }
 
-    /* Когда на .nav вешается .menu-show — показываем полноэкранный оверлей */
     .nav.menu-show {
+        display: -webkit-box;
+        display: -ms-flexbox;
         display: flex;
         position: fixed;
-        inset: 0; /* top/right/bottom/left: 0 */
+        inset: 0;
         z-index: 10;
-        align-items: center;
-        justify-content: center;
         padding: 20px;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+        background-image:
+            -webkit-linear-gradient(rgba(10, 8, 16, 0.55), rgba(10, 8, 16, 0.65)),
+            url("/assets/img/bg-mob-menu.jpg");
         background-image:
             linear-gradient(rgba(10, 8, 16, 0.55), rgba(10, 8, 16, 0.65)),
             url("/assets/img/bg-mob-menu.jpg");
@@ -107,9 +109,16 @@
     }
 
     .nav.menu-show ul {
+        display: -webkit-box;
+        display: -ms-flexbox;
         display: flex;
-        flex-direction: column;
-        align-items: center;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
         gap: 16px;
         margin: 0;
         padding: 0;
@@ -119,15 +128,14 @@
         margin: 0;
     }
 
-    /* Перебиваем .is-sticky a и задаём белый цвет пунктам в открытом меню */
     .nav.menu-show ul a,
     .nav.menu-show.is-sticky a {
         color: var(--color-light);
         font-size: 1.25rem;
+        line-height: 1.6;
         letter-spacing: 0.08em;
     }
 
-    /* Активный пункт — фиолетовый, как «ГОЛОВНА» на макете */
     .nav.menu-show ul a.active-nav,
     .nav.menu-show ul .active-nav a {
         color: var(--color-indigo);
