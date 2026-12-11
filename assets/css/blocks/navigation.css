@@ -48,5 +48,10 @@
     position: absolute;
     border-radius: 5px;
     padding: 5px 9px 3px 9px;
-    background-color: var(--color-light);
+    /*background-color: var(--color-light);*/
+    
+background-image: url('/assets/img/bg-mob-menu.jpg');
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
