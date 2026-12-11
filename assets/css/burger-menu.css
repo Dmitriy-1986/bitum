@@ -67,7 +67,7 @@ body.menu-open {
     .burger-menu {
         display: block;
         position: fixed;
-        top: 18px;
+        top: 36px;
         right: 18px;
         z-index: 20;
         border: none;
