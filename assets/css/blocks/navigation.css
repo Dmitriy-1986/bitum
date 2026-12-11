@@ -1,13 +1,13 @@
 /**
 * Navigation
 **/
-
+/*
 .nav a {
     font-weight: bold;
     text-decoration: none;
     color: var(--color-light);
     text-transform: uppercase;
-    /*text-shadow: 1px 1px 2px var(--color-dark);*/
+    text-shadow: 1px 1px 2px var(--color-dark);
     -webkit-transition: color 1s;
     -o-transition: color 1s;
     transition: color 1s;
@@ -48,10 +48,51 @@
     position: absolute;
     border-radius: 5px;
     padding: 5px 9px 3px 9px;
-    /*background-color: var(--color-light);*/
-    
-background-image: url('/assets/img/bg-mob-menu.jpg');
-    background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+    background-color: var(--color-light);
 }
+*/
+/**
+* Navigation
+**/
+
+.nav a {
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--color-light);
+    text-transform: uppercase;
+    /*text-shadow: 1px 1px 2px var(--color-dark);*/
+    -webkit-transition: color 0.3s;
+    -o-transition: color 0.3s;
+    transition: color 0.3s;
+}
+
+.nav a.active-nav {
+    color: var(--color-indigo);
+}
+
+.nav a:hover {
+    color: var(--color-indigo);
+}
+
+.is-sticky a {
+    color: var(--color-dark);
+}
+
+.nav ul {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+}
+
+.nav ul li {
+    list-style-type: none;
+    margin: 0 10px;
+}
+
+.burger-menu {
+    display: none;
+}
+
